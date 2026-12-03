@@ -1,6 +1,6 @@
 # Multi-ATS Jobs & B2B Hiring Signals Scraper (No Cookies)
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/multi-ats-jobs-hiring-signals)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/multi-ats-jobs-hiring-signals?fpr=1q038u)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-38BDF8?style=for-the-badge)](https://mcp.apify.com/?tools=viktornovakuae/multi-ats-jobs-hiring-signals)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)
 
@@ -33,7 +33,7 @@ for job in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 ## Related Workflows & Docs
-- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/multi-ats-jobs-hiring-signals
-- **Pair with DNS MX Email Validator:** https://apify.com/viktornovakuae/b2b-contact-email-validator
+- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/multi-ats-jobs-hiring-signals?fpr=1q038u
+- **Pair with DNS MX Email Validator:** https://apify.com/viktornovakuae/b2b-contact-email-validator?fpr=1q038u
 - **n8n & Make.com Templates:** https://github.com/Viktornovakuae/apify-b2b-ai-n8n-actors
 - **Architecture Guide:** https://dev.to/viktornovakuae/how-to-build-a-cookie-free-b2b-lead-pipeline-ats-hiring-signals-live-dns-mx-email-validation-4da
